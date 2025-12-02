@@ -40,11 +40,3 @@ I'm always open to discussing new opportunities, interesting projects, or just h
 - **LinkedIn:** www.linkedin.com/in/thoriq16
 
 ---
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[jolangker]&show_icons=true&theme=tokyonight" alt="Thoriq's GitHub stats"/>
-</p>
-
-<p align="center">
-  <em>"The best way to predict the future is to invent it."</em> - Alan Kay
-</p>
